@@ -1,20 +1,29 @@
-<div data-controller="email-capture">
-  <form data-email-capture-target="form" data-action="submit->email-capture#submit" class="flex gap-3 max-w-md mx-auto">
+<% button_label = local_assigns.fetch(:button_label, "Subscribe") %>
+<% success_message = local_assigns.fetch(:success_message, "Thanks for subscribing!") %>
+<% form_classes = local_assigns.fetch(:form_classes, "flex flex-col sm:flex-row gap-3 max-w-md mx-auto") %>
+
+<div
+  data-controller="email-capture"
+  <% if local_assigns[:kit_form_id].present? %>
+    data-kit-form-id="<%= local_assigns[:kit_form_id] %>"
+  <% end %>
+>
+  <form data-email-capture-target="form" data-action="submit->email-capture#submit" class="<%= form_classes %>">
     <input
       type="email"
       name="email_address"
       data-email-capture-target="email"
       placeholder="you@example.com"
       required
-      class="flex-1 border border-gray-300 rounded-lg px-4 py-3 text-sm focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+      class="flex-1 border border-gray-300 rounded-lg px-4 py-3 text-sm focus:ring-2 focus:ring-[#E63946] focus:border-[#E63946]"
     >
     <button
       type="submit"
       data-email-capture-target="button"
-      class="px-6 py-3 bg-indigo-600 text-white text-sm font-medium rounded-lg hover:bg-indigo-700 transition-colors"
+      class="px-6 py-3 bg-[#E63946] text-white text-sm font-medium rounded-lg hover:bg-[#CC2D3A] transition-colors"
     >
-      Subscribe
+      <%= button_label %>
     </button>
   </form>
-  <p data-email-capture-target="message" class="text-sm text-green-600 mt-3 hidden">Thanks for subscribing!</p>
+  <p data-email-capture-target="message" class="text-sm text-green-700 mt-3 hidden"><%= success_message %></p>
 </div>

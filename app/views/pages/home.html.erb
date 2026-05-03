@@ -1,70 +1,154 @@
-<% content_for(:title) { "Home" } %>
+<% content_for(:title) { "Pixeluis — Design and Engineering Studio" } %>
 
 <!-- Hero -->
-<section class="bg-gradient-to-br from-indigo-50 to-white py-24">
-  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-    <h1 class="text-5xl font-bold text-gray-900 mb-6">
-      Welcome to Your Brand
-    </h1>
-    <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
-      A tagline that captures your mission. Help your audience understand what you do and why it matters.
-    </p>
-    <%= link_to "Book a Consultation", book_path, class: "inline-flex items-center px-8 py-3 bg-indigo-600 text-white text-lg font-medium rounded-lg hover:bg-indigo-700 transition-colors" %>
+<section id="home" class="bg-white py-24 sm:py-28">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <p class="text-sm font-semibold uppercase tracking-[0.18em] text-[#E63946] mb-6">Pixeluis</p>
+    <div class="max-w-3xl">
+      <h1 class="text-5xl sm:text-6xl font-bold tracking-tight text-gray-950 mb-6">
+        Design and engineering under one roof.
+      </h1>
+      <p class="text-xl text-gray-700 leading-8 mb-8">
+        I help founders and small teams turn fuzzy website problems into clear, fast, good-looking digital products — without the agency handoff mess.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-3">
+        <%= link_to "Book a Discovery Call", book_path, class: "inline-flex items-center justify-center rounded-lg bg-[#E63946] px-6 py-3 text-sm font-semibold text-white hover:bg-[#CC2D3A] transition-colors" %>
+        <a href="#free-brief" class="inline-flex items-center justify-center rounded-lg border border-gray-300 px-6 py-3 text-sm font-semibold text-gray-950 hover:border-gray-950 transition-colors">
+          Get the free website brief
+        </a>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- About -->
-<section class="py-16">
+<!-- Why Pixeluis -->
+<section id="work" class="bg-[#F8F8F6] py-20">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-3 gap-8">
+      <div class="lg:col-span-1">
+        <p class="text-sm font-semibold uppercase tracking-[0.18em] text-[#E63946] mb-3">The problem</p>
+        <h2 class="text-3xl font-bold tracking-tight text-gray-950">Most website projects leak time in the handoff.</h2>
+      </div>
+      <div class="lg:col-span-2 grid sm:grid-cols-3 gap-4">
+        <div class="rounded-xl border border-gray-200 bg-white p-6">
+          <h3 class="font-semibold text-gray-950 mb-2">Strategy gets vague</h3>
+          <p class="text-sm leading-6 text-gray-600">The offer, audience, CTA, and page structure are treated like decoration instead of business logic.</p>
+        </div>
+        <div class="rounded-xl border border-gray-200 bg-white p-6">
+          <h3 class="font-semibold text-gray-950 mb-2">Design fights development</h3>
+          <p class="text-sm leading-6 text-gray-600">Pretty mockups become slow, fragile pages when nobody owns the full path from idea to shipped site.</p>
+        </div>
+        <div class="rounded-xl border border-gray-200 bg-white p-6">
+          <h3 class="font-semibold text-gray-950 mb-2">Premium pricing needs proof</h3>
+          <p class="text-sm leading-6 text-gray-600">If the copy, visuals, speed, and flow do not support trust, the price starts doing all the arguing.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services / Pricing -->
+<section id="pricing" class="py-20 bg-white">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl mb-12">
+      <p class="text-sm font-semibold uppercase tracking-[0.18em] text-[#E63946] mb-3">Services</p>
+      <h2 class="text-4xl font-bold tracking-tight text-gray-950 mb-4">Clear options. No mystery proposal theatre.</h2>
+      <p class="text-gray-700 leading-7">Pick the level of help that matches where the site is today. If the brief is messy, we fix that first.</p>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-6">
+      <article class="rounded-2xl border border-gray-200 bg-white p-7 shadow-sm">
+        <p class="text-sm font-semibold uppercase tracking-[0.14em] text-gray-500 mb-4">Audit</p>
+        <h3 class="text-3xl font-bold text-gray-950 mb-2">$2,500</h3>
+        <p class="text-sm leading-6 text-gray-600 mb-6">For existing sites that need sharp diagnosis before money gets thrown at a redesign.</p>
+        <ul class="space-y-3 text-sm text-gray-700">
+          <li>Homepage and conversion audit</li>
+          <li>Messaging and UX recommendations</li>
+          <li>Priority fix list you can act on</li>
+        </ul>
+      </article>
+
+      <article class="rounded-2xl border-2 border-[#E63946] bg-white p-7 shadow-sm">
+        <p class="text-sm font-semibold uppercase tracking-[0.14em] text-[#E63946] mb-4">Redesign</p>
+        <h3 class="text-3xl font-bold text-gray-950 mb-2">$8,000</h3>
+        <p class="text-sm leading-6 text-gray-600 mb-6">For businesses with a real offer and a website that no longer matches the quality of the work.</p>
+        <ul class="space-y-3 text-sm text-gray-700">
+          <li>Messaging hierarchy and page structure</li>
+          <li>Custom visual direction</li>
+          <li>High-performance Rails implementation</li>
+        </ul>
+      </article>
+
+      <article class="rounded-2xl border border-gray-200 bg-white p-7 shadow-sm">
+        <p class="text-sm font-semibold uppercase tracking-[0.14em] text-gray-500 mb-4">Full Build</p>
+        <h3 class="text-3xl font-bold text-gray-950 mb-2">$15,000+</h3>
+        <p class="text-sm leading-6 text-gray-600 mb-6">For new products, complete overhauls, or sites that need more than a prettier homepage.</p>
+        <ul class="space-y-3 text-sm text-gray-700">
+          <li>Product and content structure</li>
+          <li>Design system and build</li>
+          <li>Admin-ready content foundation</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Lead Magnet -->
+<section id="free-brief" class="py-20 bg-[#F8F8F6]">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="rounded-3xl border border-gray-200 bg-white p-8 sm:p-10 lg:p-12 shadow-sm">
+      <div class="grid lg:grid-cols-[1.1fr_0.9fr] gap-10 items-start">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-[0.18em] text-[#E63946] mb-4">Free template</p>
+          <h2 class="text-4xl font-bold tracking-tight text-gray-950 mb-5">Not ready for a full redesign yet?</h2>
+          <p class="text-lg leading-8 text-gray-700 mb-6">
+            Grab the free Website Brief Template I use before designing or rebuilding a site. Fill it in yourself, or feed it to AI to sharpen your copy, structure, and offer before you spend money on design.
+          </p>
+          <p class="text-sm leading-6 text-gray-600">
+            It helps you clarify what your site actually needs before you hire anyone — me included.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-gray-200 bg-[#F8F8F6] p-6">
+          <h3 class="font-semibold text-gray-950 mb-3">Get the Free Website Brief Template</h3>
+          <p class="text-sm leading-6 text-gray-600 mb-5">Enter your email and I’ll send the template plus the AI prompt for turning it into a sharper homepage plan.</p>
+          <%= render "shared/email_capture", button_label: "Get the free brief", success_message: "You’re in. Check your inbox for the website brief template." %>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="py-20 bg-white">
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid md:grid-cols-2 gap-12 items-center">
-      <div>
-        <h2 class="text-3xl font-bold text-gray-900 mb-4">About Me</h2>
-        <p class="text-gray-600 mb-4">
-          Share your story here. Talk about your background, expertise, and what drives you. This is where visitors connect with you on a personal level.
-        </p>
-        <p class="text-gray-600">
-          Mention your qualifications, experience, and the transformation you help your clients achieve.
-        </p>
-      </div>
-      <div class="bg-gray-200 rounded-2xl h-80 flex items-center justify-center text-gray-400">
-        Photo placeholder
-      </div>
+    <div class="max-w-2xl mb-10">
+      <p class="text-sm font-semibold uppercase tracking-[0.18em] text-[#E63946] mb-3">FAQ</p>
+      <h2 class="text-4xl font-bold tracking-tight text-gray-950">A few straight answers.</h2>
+    </div>
+
+    <div class="divide-y divide-gray-200 border-y border-gray-200">
+      <details class="group py-6" open>
+        <summary class="cursor-pointer list-none font-semibold text-gray-950">What if I’m not ready to hire Pixeluis yet?</summary>
+        <p class="mt-3 text-sm leading-6 text-gray-600">Start with the free brief. If it gives you enough clarity to improve the site yourself, excellent. If it exposes the bigger mess, we can talk.</p>
+      </details>
+      <details class="group py-6">
+        <summary class="cursor-pointer list-none font-semibold text-gray-950">Why is Pixeluis more expensive than a template or cheap freelancer?</summary>
+        <p class="mt-3 text-sm leading-6 text-gray-600">Because the work is not just assembling sections. It is offer clarity, UX, visual direction, performance, and implementation handled by one person who understands the whole system.</p>
+      </details>
+      <details class="group py-6">
+        <summary class="cursor-pointer list-none font-semibold text-gray-950">Can you just audit my current website first?</summary>
+        <p class="mt-3 text-sm leading-6 text-gray-600">Yes. The audit is the cleanest entry point when you know the site is underperforming but do not yet know whether it needs small fixes or a proper rebuild.</p>
+      </details>
     </div>
   </div>
 </section>
 
-<!-- What I Offer -->
-<section class="bg-gray-50 py-16">
-  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-    <h2 class="text-3xl font-bold text-gray-900 mb-12">What I Offer</h2>
-    <div class="grid md:grid-cols-3 gap-8">
-      <div class="bg-white p-6 rounded-xl shadow-sm">
-        <div class="text-3xl mb-4">🎙️</div>
-        <h3 class="font-semibold text-lg mb-2">Podcast</h3>
-        <p class="text-gray-600 text-sm">Listen to conversations about topics that matter.</p>
-        <%= link_to "Listen Now →", podcasts_path, class: "text-indigo-600 text-sm font-medium mt-3 inline-block hover:text-indigo-700" %>
-      </div>
-      <div class="bg-white p-6 rounded-xl shadow-sm">
-        <div class="text-3xl mb-4">✍️</div>
-        <h3 class="font-semibold text-lg mb-2">Blog</h3>
-        <p class="text-gray-600 text-sm">Read insights and practical advice on your journey.</p>
-        <%= link_to "Read More →", blog_path, class: "text-indigo-600 text-sm font-medium mt-3 inline-block hover:text-indigo-700" %>
-      </div>
-      <div class="bg-white p-6 rounded-xl shadow-sm">
-        <div class="text-3xl mb-4">📅</div>
-        <h3 class="font-semibold text-lg mb-2">Consultations</h3>
-        <p class="text-gray-600 text-sm">Book a 1-on-1 session to get personalized guidance.</p>
-        <%= link_to "Book Now →", book_path, class: "text-indigo-600 text-sm font-medium mt-3 inline-block hover:text-indigo-700" %>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Email Capture -->
-<section class="py-16">
-  <div class="max-w-xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-    <h2 class="text-3xl font-bold text-gray-900 mb-4">Stay in the Loop</h2>
-    <p class="text-gray-600 mb-8">Join the newsletter for exclusive insights, new episodes, and updates.</p>
-    <%= render "shared/email_capture" %>
+<!-- Final CTA -->
+<section class="py-20 bg-gray-950 text-white">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-4xl font-bold tracking-tight mb-5">Want the site handled properly?</h2>
+    <p class="text-lg leading-8 text-gray-300 max-w-2xl mx-auto mb-8">Book a discovery call and we’ll figure out whether you need an audit, a redesign, or a full build. No bloated pitch deck required.</p>
+    <%= link_to "Book a Discovery Call", book_path, class: "inline-flex items-center justify-center rounded-lg bg-[#E63946] px-6 py-3 text-sm font-semibold text-white hover:bg-[#CC2D3A] transition-colors" %>
   </div>
 </section>
